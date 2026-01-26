@@ -3,6 +3,8 @@
 ## 프로젝트 내용
   - 한국은행 OPEN API를 통해 국제 경제상황 분석후 시각화하기
 
+<img width="4941" height="3848" alt="Image" src="https://github.com/user-attachments/assets/70f9fd0d-cfdd-4b65-b9cf-f4753f55317d" />
+
 ### 가설
   - 최근 미국이 중국을 견제하는 이유가 뭘까?
   - 견제해서 생긴 영향이 있을까?
@@ -51,6 +53,3 @@ https://ecos.bok.or.kr/api/StatisticSearch/API_KEY/json/kr/1/10000/통게코드/
 5. 수입, 수출의 비율이 외환보유액과 상관관계가 있을까?
   - **양의 상관관계 (중국) 외환보유액** 차트에서도 압도적인 1위(300만 달러 상회)를 기록
   - 외환보유액 차트에서도 압도적인 1위(300만 달러 상회)를 기록 **"수출 우위 = 높은 외환보유액"**
-
-###### 분석에 사용된 자료
-<img width="4941" height="3848" alt="Image" src="https://github.com/user-attachments/assets/70f9fd0d-cfdd-4b65-b9cf-f4753f55317d" />
