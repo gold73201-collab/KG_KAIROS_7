@@ -40,7 +40,6 @@ for stat_code, info in stat_codes.items():
     print(f"조회 중: {stat_code} - {info['name']} (주기: {info['cycle']})")
     
     cycle = info['cycle']
-    url = f"{BASE_URL}/StatisticSearch/{API_KEY}/json/kr/1/10000/{stat_code}/{cycle}/{start_date}/{end_date}/?/?/?"
 
     if cycle == 'A':
         s_date = start_date[:4]  # 202001 -> 2020
@@ -59,7 +58,6 @@ for stat_code, info in stat_codes.items():
     # 수정된 s_date, e_date를 URL에 적용
     url = f"{BASE_URL}/StatisticSearch/{API_KEY}/json/kr/1/10000/{stat_code}/{cycle}/{s_date}/{e_date}/?/?/?"
     
-    # ... 이하 동일
     try:
         response = requests.get(url)
         response.raise_for_status()
